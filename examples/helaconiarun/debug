@@ -1,0 +1,24 @@
+generate g g > cc~(3S11) g
+set energy_beam1 = 6500
+set energy_beam2 = 6500
+set minptconia = 2
+set seed = 1
+set unwgt = T
+set unwevt = 10000
+set preunw = 15000
+launch
+Traceback (most recent call last):
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/extended_cmd.py", line 865, in onecmd
+    return self.onecmd_orig(line, **opt)
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/extended_cmd.py", line 858, in onecmd_orig
+    return func(arg, **opt)
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/helaconia_interface.py", line 388, in do_launch
+    run_interface.HELACOniaRunCmd(None,self.options)
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/helaconia_run_interface.py", line 157, in __init__
+    result_path = self.collect_results(cwd=cwd)
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/helaconia_run_interface.py", line 203, in collect_results
+    tmpnmax, tmpacc, tmpsd =self.read_result(screenoutput,gener=gener)
+  File "/home/hao/HELAC-ONIA/HELAC-Onia-2.0.1/cluster/pythoncode/helaconia_run_interface.py", line 653, in read_result
+    raise HELACOniaError("%s is not a valid file"%str(file))
+HELACOniaError: /home/hao/PYTHIA/pythia8314/examples/helaconiarun/PROC_HO_0/P0_calc_0/output/screen_output.txt is not a valid file
+Fail to write options with error do_display() takes exactly 2 arguments (3 given)

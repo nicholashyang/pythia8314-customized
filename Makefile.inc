@@ -1,6 +1,6 @@
 # PYTHIA configuration file.
-# Generated on Thu Jul 24 18:10:18 BST 2025 with the following command:
-# ./configure --with-root --with-fastjet3
+# Generated on Sat Sep 13 22:39:35 BST 2025 with the following command:
+# ./configure --with-root --with-rivet --with-fastjet3
 
 # Install directory prefixes.
 PREFIX_BIN=/home/hao/PYTHIA/pythia8314/bin
@@ -59,11 +59,11 @@ POWHEG_BIN=
 POWHEG_INCLUDE=
 POWHEG_LIB=
 
-RIVET_USE=false
-RIVET_CONFIG=
-RIVET_BIN=
-RIVET_INCLUDE=
-RIVET_LIB=
+RIVET_USE=true
+RIVET_CONFIG=rivet-config
+RIVET_BIN=/home/hao/RIVET/local/bin/
+RIVET_INCLUDE=-I/home/hao/RIVET/local/include
+RIVET_LIB=-L/home/hao/RIVET/local/lib -Wl,-rpath,/home/hao/RIVET/local/lib -lRivet
 
 YODA_USE=false
 YODA_CONFIG=
